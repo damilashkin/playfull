@@ -200,14 +200,7 @@ const NEWS_FEEDS = [
   { category: 'Единоборства', name: 'Спорт-Экспресс', rss: 'https://www.sport-express.ru/fighting/rss/' },
   { category: 'Единоборства', name: 'Чемпионат', rss: 'https://www.championat.com/xml/rss_boxing.xml' },
   { category: 'Все', name: 'РИА Спорт', rss: 'https://ria.ru/export/rss2/sport/index.xml' },
-  { category: 'Все', name: 'Газета.Ru Спорт', rss: 'https://www.gazeta.ru/export/rss/sport.xml' },
-    { category: 'Все', name: 'Sportbox', rss: 'https://news.sportbox.ru/taxonomy/term/7210/0/feed' },
-  { category: 'Все', name: 'ТАСС Спорт', rss: 'https://tass.ru/rss/v2.xml?sections=sport' },
-  { category: 'Футбол', name: 'Sportbox Футбол', rss: 'https://news.sportbox.ru/taxonomy/term/1/0/feed' },
-  { category: 'Хоккей', name: 'Sportbox Хоккей', rss: 'https://news.sportbox.ru/taxonomy/term/2/0/feed' },
-  { category: 'Баскетбол', name: 'Sportbox Баскетбол', rss: 'https://news.sportbox.ru/taxonomy/term/3/0/feed' },
-  { category: 'Единоборства', name: 'Sportbox Бокс/ММА', rss: 'https://news.sportbox.ru/taxonomy/term/6/0/feed' },
-
+  { category: 'Все', name: 'Газета.Ru Спорт', rss: 'https://www.gazeta.ru/export/rss/sport.xml' }
 ];
 
 // Оформление обложек по категориям (локально, без картинок из сети)
